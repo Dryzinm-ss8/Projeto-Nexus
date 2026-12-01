@@ -1,0 +1,165 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0b0b12;
+    color: #ffffff;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+
+.navbar {
+    background-color: #11111c;
+    border-bottom: 1px solid #29213d;
+    padding: 18px 0;
+}
+
+.navbar-brand {
+    color: #a855f7 !important;
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+
+.nav-link {
+    color: #cccccc !important;
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #a855f7 !important;
+}
+
+
+main h1 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+main h1::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background: #a855f7;
+    margin: 15px auto;
+    border-radius: 10px;
+}
+
+main > .text-center p {
+    color: #9999aa;
+}
+
+
+.contact-card {
+    background-color: #141420;
+    border: 1px solid #29213d;
+    border-radius: 16px;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.contact-card:hover {
+    border-color: #a855f7;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 30px #a855f71a;
+}
+
+.contact-card h3 {
+    color: #a855f7;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+
+.form-label {
+    color: #dddddd;
+}
+
+.form-control {
+    background-color: #0b0b12;
+    border: 1px solid #353044;
+    color: #ffffff;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.form-control:focus {
+    background-color: #0b0b12;
+    border-color: #a855f7;
+    color: #ffffff;
+    box-shadow: 0 0 0 0.2rem #a855f733;
+}
+
+.form-control::placeholder {
+    color: #777788;
+}
+
+
+.btn-purple {
+    background: linear-gradient(135deg, #9333ea, #6b21a8);
+    color: #ffffff;
+    border: none;
+    padding: 13px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-purple:hover {
+    background: linear-gradient(135deg, #a855f7, #7e22ce);
+    color: #ffffff;
+    transform: scale(1.02);
+    box-shadow: 0 5px 20px #a855f755;
+}
+
+.info-card {
+    background-color: #1c1b2b;
+    border: 1px solid #302744;
+    border-radius: 10px;
+    padding: 18px;
+    transition: 0.3s;
+}
+
+.info-card:hover {
+    border-color: #a855f7;
+}
+
+.info-card h5 {
+    color: #a855f7;
+    font-size: 16px;
+}
+
+.info-card p {
+    color: #cccccc;
+    margin-bottom: 0;
+}
+
+.contact-card > p {
+    color: #9999aa;
+}
+
+
+footer {
+    background-color: #11111c;
+    border-top: 1px solid #29213d;
+    color: #777788;
+    margin-top: 30px;
+}
+
+
+@media (max-width: 768px) {
+    main h1 {
+        font-size: 32px;
+    }
+
+    .contact-card {
+        padding: 20px !important;
+    }
+}
